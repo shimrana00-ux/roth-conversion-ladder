@@ -1,2 +1,7 @@
-# roth-conversion-ladder
-Roth Conversion Ladder — Eleanor Ridge financial tool by Shimran Alam
+# Roth Conversion Ladder
+
+Convert in low-income years.
+
+Free portfolio tool from Eleanor Ridge. Education only, not financial advice.
+
+Built by Shimran Alam.
